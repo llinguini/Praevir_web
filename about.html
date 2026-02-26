@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Quiénes somos | PRAEVIR</title>
+    <meta
+      name="description"
+      content="PRAEVIR: agencia especializada en estrategias de protección patrimonial."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Saltar al contenido</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="./index.html" aria-label="PRAEVIR, inicio">
+          <img
+            class="brand__banner"
+            src="./assets/praevir-banner.png"
+            alt="PRAEVIR Soluciones patrimoniales"
+            loading="eager"
+            decoding="async"
+          />
+        </a>
+
+        <nav class="nav" aria-label="Navegación principal">
+          <a class="nav__link" href="./index.html#home">Home</a>
+          <a class="nav__link" href="./about.html">Quiénes somos</a>
+          <a class="nav__link" href="./index.html#vision">Visión</a>
+          <a class="nav__link" href="./index.html#servicios">Servicios</a>
+          <a class="nav__link" href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content">
+        <div class="container">
+          <div style="margin-top: 5%;">
+            <h1 class="hero__title" style="text-align: center;">Quiénes somos</h1>
+            <p class="" style="text-align: center; font-size: 130%;">
+              Somos una agencia especializada en el diseño de estrategias de protección patrimonial.
+            </p>
+          </div>
+        </div>
+        
+      </section>
+
+      <section class="section reveal">
+        <div class="container section__inner">
+          <div class="section__header">
+            <h2 class="section__title" style="margin-bottom: 10px;">Nuestro enfoque</h2>
+            <p class="section__lead">
+              La protección no es un producto aislado: es una estructura que se diseña y se mantiene.
+            </p>
+          </div>
+
+          <div class="prose">
+            <p>
+              Acompañamos de forma cercana y personalizada a cada cliente en la identificación de
+              riesgos, la toma de decisiones y la construcción de soluciones que protejan su
+              estabilidad y crecimiento a largo plazo.
+            </p>
+            <p>
+              Trabajamos bajo un modelo personalizado, asegurando claridad, acompañamiento y
+              continuidad.
+            </p>
+          </div>
+        </div>
+
+      <section class="section reveal">
+        <div class="container section__inner">
+          <div class="section__header">
+            <h2 class="section__title" style="margin-bottom: 10px;">Nuestra visión</h2>
+            <p class="section__lead">
+              En PRAEVIR entendemos la protección como parte de una planeación integral.
+            </p>
+          </div>
+
+          <div class="prose">
+            <p>
+              Nuestro trabajo consiste en analizar, estructurar y dar seguimiento a soluciones que
+              respondan verdaderamente a los objetivos financieros de cada cliente, ya sea en el
+              ámbito personal, familiar o empresarial, tanto de pequeñas y medianas empresas como de
+              estructuras corporativas más consolidadas.
+            </p>
+            <p>
+              Trabajamos bajo un modelo personalizado, asegurando claridad, acompañamiento y
+              continuidad.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="section section--tinted reveal">
+        <div class="container section__inner">
+          <div class="section__header">
+            <h2 class="section__title">Contacto</h2>
+            <p class="section__lead">
+              Si quieres, lo vemos contigo: objetivos, contexto y las opciones más coherentes.
+            </p>
+          </div>
+
+          <div class="contact">
+            <form
+              class="form"
+              action="https://formsubmit.co/hcasas@praevir.mx"
+              method="post"
+            >
+              <!-- FormSubmit config -->
+              <input type="hidden" name="_subject" value="Nuevo mensaje desde praevir.mx" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="text" name="_honey" class="visually-hidden" tabindex="-1" />
+
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Nombre</span>
+                  <input class="field__input" name="firstName" autocomplete="given-name" required />
+                </label>
+                <label class="field">
+                  <span class="field__label">Apellido</span>
+                  <input class="field__input" name="lastName" autocomplete="family-name" required />
+                </label>
+              </div>
+
+              <label class="field">
+                <span class="field__label">Email</span>
+                <input
+                  class="field__input"
+                  type="email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                />
+              </label>
+
+              <label class="field">
+                <span class="field__label">Mensaje</span>
+                <textarea
+                  class="field__input field__input--textarea"
+                  name="message"
+                  rows="6"
+                  required
+                ></textarea>
+              </label>
+
+              <button class="btn btn--primary" type="submit">Enviar</button>
+              <p class="form__hint">
+                Al enviar aceptas ser contactado para continuar con tu solicitud.
+              </p>
+            </form>
+
+            <aside class="contact__aside">
+              <div class="note">
+                <h3 class="note__title">Atención personalizada</h3>
+                <p class="note__text">
+                  Te orientamos en la identificación de riesgos, toma de decisiones y seguimiento.
+                </p>
+                <p class="note__text">
+                  <!--
+                    WhatsApp setup:
+                    - Replace <PHONE_E164> with your number in E.164 format, e.g. 5215512345678
+                    - Replace <MESSAGE_ENCODED> with an URL-encoded message
+                      Example message (not encoded):
+                      "Hola, me gustaría recibir asesoría sobre seguros con PRAEVIR."
+                  -->
+                  <a
+                    class="btn btn--soft"
+                    href="https://wa.me/5215630284890?text=Hola!%20me%20gustaria%20recibir%20asesoria%20sobre%20seguros%20con%20PRAEVIR."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    WhatsApp
+                  </a>
+                  
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="footer__brand"><span class="brand__name">PRAEVIR</span></p>
+        <p class="footer__legal">© <span id="year">2026</span> PRAEVIR. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+
